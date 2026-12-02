@@ -51,20 +51,20 @@ footer b{color:var(--fg-dim);font-weight:600}
 </style></head><body>
 <header class="brand"><div class="wrap">
 <div class="mono">S</div><div class="mk"><b>SAGASP</b><span>Observatório do setor</span></div>
-<div class="fresh"><span class="dot"></span>Dados oficiais · ago/2026</div>
+<div class="fresh"><span class="dot"></span>Dados oficiais · out/2026</div>
 </div></header>
 <main class="wrap">
 <div class="ph"><h1>Vínculos de emprego</h1><p>Quantos postos de trabalho com carteira assinada o comércio atacadista de alimentos sustenta no estado, e em quais ramos.</p><div class="src">Fonte: Empregos formais (RAIS) · empresas ativas · 25 atividades · estado de SP</div></div>
-<div class="kpis"><div class="kpi"><div class="lab">Empregos formais</div><div class="val ">121.895</div><div class="meta">vínculos com carteira no setor</div></div><div class="kpi"><div class="lab">Empresas que empregam</div><div class="val ">5.091</div><div class="meta">23% do setor</div></div><div class="kpi"><div class="lab">Média por empregadora</div><div class="val ">24</div><div class="meta">funcionários por empresa</div></div><div class="kpi"><div class="lab">Maior atividade</div><div class="val ">37.687</div><div class="meta">produtos alimentícios em geral</div></div></div>
+<div class="kpis"><div class="kpi"><div class="lab">Empregos formais</div><div class="val ">29.891</div><div class="meta">vínculos com carteira no setor</div></div><div class="kpi"><div class="lab">Empresas que empregam</div><div class="val ">1.134</div><div class="meta">20% do setor</div></div><div class="kpi"><div class="lab">Média por empregadora</div><div class="val ">26</div><div class="meta">funcionários por empresa</div></div><div class="kpi"><div class="lab">Maior atividade</div><div class="val ">11.666</div><div class="meta">produtos alimentícios em geral</div></div></div>
 <div class="grid"><div class="card full"><h3>Onde está o emprego</h3><div class="cap">Empregos formais por ramo do atacado</div><div class="rank" id="b0"></div></div></div>
-<div class="nota">O setor reúne <b>121.895 empregos formais</b>. A maior parte está em poucas atividades — produtos alimentícios, mercadorias em geral e bebidas concentram boa parte da mão de obra.</div>
+<div class="nota">O setor reúne <b>29.891 empregos formais</b>. A maior parte está em poucas atividades — produtos alimentícios, mercadorias em geral e bebidas concentram boa parte da mão de obra.</div>
 </main>
 <footer><div class="wrap">
 <div><b>Fontes:</b> Receita Federal · Novo CAGED (Ministério do Trabalho) · RAIS</div>
-<div><b>Atualização automática mensal</b> · dados até ago/2026</div>
+<div><b>Atualização automática mensal</b> · dados até out/2026</div>
 </div></footer>
 <script>
-var D={"blocos": [{"t": "rank", "titulo": "Onde está o emprego", "cap": "Empregos formais por ramo do atacado", "d": [["Produtos alimentícios em geral", 37687], ["Mercadorias em geral, com predominância de produtos alimentícios", 18886], ["Cerveja, chope e refrigerante", 17438], ["Carnes bovinas e suínas e derivados", 7960], ["Outros produtos alimentícios não especificados anteriormente", 7048], ["Leite e laticínios", 6491]], "full": true}]};
+var D={"blocos": [{"t": "rank", "titulo": "Onde está o emprego", "cap": "Empregos formais por ramo do atacado", "d": [["Produtos alimentícios em geral", 11666], ["Leite e laticínios", 4063], ["Mercadorias em geral, com predominância de produtos alimentícios", 3600], ["Carnes bovinas e suínas e derivados", 3381], ["Outros produtos alimentícios não especificados anteriormente", 1982], ["Pães, bolos, biscoitos e similares", 1208]], "full": true}]};
 var fmt=function(n){return Number(n).toLocaleString('pt-BR')};
 function rank(el,data,color,suf){var max=Math.max.apply(null,data.map(function(d){return d[1]}));
  el.innerHTML=data.map(function(d){var w=Math.round(d[1]/max*100);var bg=color?('background:'+color):'';

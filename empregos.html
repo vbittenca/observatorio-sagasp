@@ -51,20 +51,20 @@ footer b{color:var(--fg-dim);font-weight:600}
 </style></head><body>
 <header class="brand"><div class="wrap">
 <div class="mono">S</div><div class="mk"><b>SAGASP</b><span>Observatório do setor</span></div>
-<div class="fresh"><span class="dot"></span>Dados oficiais · ago/2026</div>
+<div class="fresh"><span class="dot"></span>Dados oficiais · out/2026</div>
 </div></header>
 <main class="wrap">
 <div class="ph"><h1>Movimentação de empregos</h1><p>As vagas abertas e fechadas com carteira assinada no setor, mês a mês. O saldo mostra se o comércio atacadista de alimentos está criando ou perdendo empregos.</p><div class="src">Fonte: Novo CAGED · Ministério do Trabalho · 25 atividades · estado de SP</div></div>
-<div class="kpis"><div class="kpi"><div class="lab">Saldo em 12 meses</div><div class="val pos">+4.131</div><div class="meta">mais contratações que saídas</div></div><div class="kpi"><div class="lab">Contratações</div><div class="val ">90.597</div><div class="meta">em 12 meses</div></div><div class="kpi"><div class="lab">Desligamentos</div><div class="val ">86.466</div><div class="meta">em 12 meses</div></div><div class="kpi"><div class="lab">Salário de entrada</div><div class="val ">R$ 2.573</div><div class="meta">média na contratação</div></div></div>
+<div class="kpis"><div class="kpi"><div class="lab">Saldo em 12 meses</div><div class="val pos">+998</div><div class="meta">mais contratações que saídas</div></div><div class="kpi"><div class="lab">Contratações</div><div class="val ">19.753</div><div class="meta">em 12 meses</div></div><div class="kpi"><div class="lab">Desligamentos</div><div class="val ">18.755</div><div class="meta">em 12 meses</div></div><div class="kpi"><div class="lab">Salário de entrada</div><div class="val ">R$ 2.875</div><div class="meta">média na contratação</div></div></div>
 <div class="grid"><div class="card full"><h3>Saldo de empregos, mês a mês</h3><div class="cap">Contratações menos desligamentos em cada mês · últimos 12 meses</div><svg class="chart" id="b0" viewBox="0 0 640 200" role="img" aria-label="Saldo de empregos, mês a mês"></svg></div></div>
-<div class="nota">Nos últimos 12 meses o setor <b>criou 4.131 postos a mais</b> do que fechou — um saldo positivo, com variação natural entre os meses do ano.</div>
+<div class="nota">Nos últimos 12 meses o setor <b>criou 998 postos a mais</b> do que fechou — um saldo positivo, com variação natural entre os meses do ano.</div>
 </main>
 <footer><div class="wrap">
 <div><b>Fontes:</b> Receita Federal · Novo CAGED (Ministério do Trabalho) · RAIS</div>
-<div><b>Atualização automática mensal</b> · dados até ago/2026</div>
+<div><b>Atualização automática mensal</b> · dados até out/2026</div>
 </div></footer>
 <script>
-var D={"blocos": [{"t": "diverg", "titulo": "Saldo de empregos, mês a mês", "cap": "Contratações menos desligamentos em cada mês · últimos 12 meses", "d": [{"m": "ago/25", "v": 1098}, {"m": "set/25", "v": 512}, {"m": "out/25", "v": 414}, {"m": "nov/25", "v": 438}, {"m": "dez/25", "v": -784}, {"m": "jan/26", "v": -840}, {"m": "fev/26", "v": 874}, {"m": "mar/26", "v": 1105}, {"m": "abr/26", "v": -308}, {"m": "mai/26", "v": 399}, {"m": "jun/26", "v": 918}, {"m": "jul/26", "v": 616}, {"m": "ago/26", "v": 787}], "full": true}]};
+var D={"blocos": [{"t": "diverg", "titulo": "Saldo de empregos, mês a mês", "cap": "Contratações menos desligamentos em cada mês · últimos 12 meses", "d": [{"m": "out/25", "v": 145}, {"m": "nov/25", "v": 158}, {"m": "dez/25", "v": -283}, {"m": "jan/26", "v": -421}, {"m": "fev/26", "v": 149}, {"m": "mar/26", "v": 385}, {"m": "abr/26", "v": 45}, {"m": "mai/26", "v": 255}, {"m": "jun/26", "v": 170}, {"m": "jul/26", "v": 201}, {"m": "ago/26", "v": 123}, {"m": "set/26", "v": 117}, {"m": "out/26", "v": 99}], "full": true}]};
 var fmt=function(n){return Number(n).toLocaleString('pt-BR')};
 function rank(el,data,color,suf){var max=Math.max.apply(null,data.map(function(d){return d[1]}));
  el.innerHTML=data.map(function(d){var w=Math.round(d[1]/max*100);var bg=color?('background:'+color):'';

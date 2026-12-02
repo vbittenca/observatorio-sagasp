@@ -51,20 +51,20 @@ footer b{color:var(--fg-dim);font-weight:600}
 </style></head><body>
 <header class="brand"><div class="wrap">
 <div class="mono">S</div><div class="mk"><b>SAGASP</b><span>Observatório do setor</span></div>
-<div class="fresh"><span class="dot"></span>Dados oficiais · ago/2026</div>
+<div class="fresh"><span class="dot"></span>Dados oficiais · out/2026</div>
 </div></header>
 <main class="wrap">
 <div class="ph"><h1>Empresas do setor</h1><p>Quantas empresas de comércio atacadista de alimentos existem hoje em atividade no estado de São Paulo, de que porte e em quais ramos.</p><div class="src">Fonte: Cadastro de empresas · Receita Federal · 25 atividades · estado de SP</div></div>
-<div class="kpis"><div class="kpi"><div class="lab">Empresas ativas</div><div class="val ">21.463</div><div class="meta">no estado de São Paulo</div></div><div class="kpi"><div class="lab">Atividades</div><div class="val ">25</div><div class="meta">ramos do atacado (CNAEs)</div></div><div class="kpi"><div class="lab">Microempresas</div><div class="val ">48%</div><div class="meta">10.336 empresas</div></div><div class="kpi"><div class="lab">No Simples</div><div class="val ">39%</div><div class="meta">8.493 empresas</div></div></div>
+<div class="kpis"><div class="kpi"><div class="lab">Empresas ativas</div><div class="val ">5.635</div><div class="meta">no estado de São Paulo</div></div><div class="kpi"><div class="lab">Atividades</div><div class="val ">25</div><div class="meta">ramos do atacado (CNAEs)</div></div><div class="kpi"><div class="lab">Microempresas</div><div class="val ">42%</div><div class="meta">2.416 empresas</div></div><div class="kpi"><div class="lab">No Simples</div><div class="val ">38%</div><div class="meta">2.168 empresas</div></div></div>
 <div class="grid"><div class="card full"><h3>Tamanho das empresas</h3><div class="cap">Por porte · % do total de empresas ativas</div><svg class="chart" id="b0" viewBox="0 0 640 200" role="img" aria-label="Tamanho das empresas"></svg></div><div class="card"><h3>Ramos com mais empresas</h3><div class="cap">% das empresas do setor</div><div class="rank" id="b1"></div></div></div>
-<div class="nota">São <b>21.463 empresas ativas</b> no estado, quase metade (46%) com empregados registrados na RAIS. O capital social mediano é de <b>R$ 62 mil</b> — um setor de muitos negócios pequenos e familiares.</div>
+<div class="nota">São <b>5.635 empresas ativas</b> no estado, quase metade (46%) com empregados registrados na RAIS. O capital social mediano é de <b>R$ 62 mil</b> — um setor de muitos negócios pequenos e familiares.</div>
 </main>
 <footer><div class="wrap">
 <div><b>Fontes:</b> Receita Federal · Novo CAGED (Ministério do Trabalho) · RAIS</div>
-<div><b>Atualização automática mensal</b> · dados até ago/2026</div>
+<div><b>Atualização automática mensal</b> · dados até out/2026</div>
 </div></footer>
 <script>
-var D={"blocos": [{"t": "vbars", "titulo": "Tamanho das empresas", "cap": "Por porte · % do total de empresas ativas", "d": [["Microempresa", 48.2], ["Empresa de Pequeno Porte", 24.5], ["Demais portes", 27.4]], "suf": "%", "full": true}, {"t": "rank", "titulo": "Ramos com mais empresas", "cap": "% das empresas do setor", "d": [["Produtos alimentícios em geral", 24.9], ["Outros produtos alimentícios não especificados anteriormente", 10.2], ["Mercadorias em geral, com predominância de produtos alimentícios", 8.8], ["Bebidas não especificadas anteriormente", 7.1], ["Alimentos para animais", 6.5]], "suf": "%"}]};
+var D={"blocos": [{"t": "vbars", "titulo": "Tamanho das empresas", "cap": "Por porte · % do total de empresas ativas", "d": [["Microempresa", 42.9], ["Empresa de Pequeno Porte", 30.9], ["Demais portes", 26.2]], "suf": "%", "full": true}, {"t": "rank", "titulo": "Ramos com mais empresas", "cap": "% das empresas do setor", "d": [["Produtos alimentícios em geral", 32.8], ["Outros produtos alimentícios não especificados anteriormente", 12.7], ["Mercadorias em geral, com predominância de produtos alimentícios", 11.2], ["Sorvetes", 5.9], ["Alimentos para animais", 5.1]], "suf": "%"}]};
 var fmt=function(n){return Number(n).toLocaleString('pt-BR')};
 function rank(el,data,color,suf){var max=Math.max.apply(null,data.map(function(d){return d[1]}));
  el.innerHTML=data.map(function(d){var w=Math.round(d[1]/max*100);var bg=color?('background:'+color):'';
